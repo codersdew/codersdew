@@ -1,60 +1,41 @@
-## Hi there 👋
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=CODERSDEW&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=13&descAlignY=60"/><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=WELCOME+TO+MY+PROFILE;BUILDING+SOMETHING+NEW;CODE.+CREATE.+REPEAT."/><br/>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<!--
-**codersdew/codersdew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+"LESS TALK. MORE CODE."
 
-Here are some ideas to get you started:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=180&section=header&text=KEZUOFC&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=BUILD%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=60&descSize=15"/><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+GITHUB;JAVASCRIPT+DEVELOPER;CREATIVE+MIND+%7C+TECH+ENTHUSIAST;TURNING+IDEAS+INTO+CODE"/><br/>『 LESS TALK. MORE CODE. 』
+<br/><a href="https://github.com/codersdew">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+</a><img src="https://komarev.com/ghpvc/?username=codersdew&style=for-the-badge&color=000000&label=PROFILE+VIEWS"/></div><br/>01 — ABOUT ME
 
-<br/>""GitHub" (https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/KEZUOFC)
-""Profile Views" (https://komarev.com/ghpvc/?username=KEZUOFC&style=for-the-badge&color=000000&label=PROFILE+VIEWS)" (https://github.com/KEZUOFC)
+name: CODERSDEW
+role: Developer
+focus: JavaScript & Web Development
 
-</div>---
-
-01 / ABOUT ME
-
-NAME: KEZUOFC
-ROLE: Developer
-FOCUS: JavaScript & Web Development
-INTERESTS:
+interests:
   - Bot Development
   - API Development
   - Web Applications
   - UI / UX Design
-MINDSET: Always Learning
 
----
+motto: "Always building something."
 
-02 / TECH STACK
+<br/>02 — TECH STACK
 
-<div align="center"><img src="https://skillicons.dev/icons?i=js,nodejs,html,css,python,git,github,vscode,linux&theme=dark" /></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=js,nodejs,html,css,python,git,github,vscode,linux&theme=dark"/></div><br/>03 — GITHUB STATISTICS
 
-03 / GITHUB STATISTICS
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=codersdew&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codersdew&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA"/><br/><br/>
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=KEZUOFC&show_icons=true&theme=transparent&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&border_color=333333&hide_border=false"/><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=KEZUOFC&theme=black-ice&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&border=333333"/><br/><img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEZUOFC&layout=compact&theme=transparent&title_color=FFFFFF&text_color=AAAAAA&border_color=333333"/></div>---
+<img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=codersdew&theme=dark&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF"/></div><br/>04 — CONTRIBUTION ACTIVITY
 
-04 / CONTRIBUTION GRAPH
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=codersdew&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true"/></div><br/>05 — CONNECT
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=KEZUOFC&bg_color=000000&color=ffffff&line=ffffff&point=aaaaaa&area=true&hide_border=true"/></div>---
-
-05 / CONNECT WITH ME
-
-<div align="center"><a href="https://github.com/KEZUOFC">
+<div align="center"><a href="https://github.com/codersdew">
 <img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
-</a></div>---
+</a><br/><br/>
 
-<div align="center">THANKS FOR VISITING MY PROFILE
+OPEN SOURCE • DEVELOPMENT • INNOVATION
 
-"DESIGNED WITH PASSION • POWERED BY CODE"
+<br/>"THANKS FOR VISITING"
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer"/></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer"/></div>
